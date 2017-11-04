@@ -29,12 +29,12 @@ $client = new Client([
             'secretKey'  => 'API_SECRET_KEY'
         ]);
 ```
-* [Multiple Resources](https://github.com/SphereMall/PHP-MS-Client/wiki/Multiple-Resources)
-* [Single Resource by ID](https://github.com/SphereMall/PHP-MS-Client/wiki/Single-Resource-by-ID)
-* [Limiting and Offsetting Results](https://github.com/SphereMall/PHP-MS-Client/wiki/Limiting-and-Offsetting-Results)
-* [Filtering result with specific fields](https://github.com/SphereMall/PHP-MS-Client/wiki/Filtering-result-with-specific-fields)
-* [Sorting Results](https://github.com/SphereMall/PHP-MS-Client/wiki/6.-Sorting-Results)
-* [Counting Results](https://github.com/SphereMall/PHP-MS-Client/wiki/7.-Counting-Results)
-* [Product Resource](https://github.com/SphereMall/PHP-MS-Client/wiki/8.-Product-Resource)
-  * [Get full](https://github.com/SphereMall/PHP-MS-Client/wiki/8.1.-Get-full)
-* [Shop](https://github.com/SphereMall/PHP-MS-Client/wiki/9.-Shop-service)
+* [Multiple Resources](https://github.com/SphereMall/PHP-MS-Client/wiki/1.-Multiple-Resources)
+* [Single Resource by ID](https://github.com/SphereMall/PHP-MS-Client/wiki/2.-Single-Resource-by-ID)
+* [Limiting and Offsetting Results](https://github.com/SphereMall/PHP-MS-Client/wiki/3.-Limiting-and-Offsetting-Results)
+* [Filtering result with specific fields](https://github.com/SphereMall/PHP-MS-Client/wiki/4.-Filtering-result-with-specific-fields)
+* [Sorting Results](https://github.com/SphereMall/PHP-MS-Client/wiki/5.-Sorting-Results)
+* [Counting Results](https://github.com/SphereMall/PHP-MS-Client/wiki/6.-Counting-Results)
+* [Product Resource](https://github.com/SphereMall/PHP-MS-Client/wiki/7.-Product-Resource)
+  * [Get full](https://github.com/SphereMall/PHP-MS-Client/wiki/7.1.-Get-full)
+* [Shop](https://github.com/SphereMall/PHP-MS-Client/wiki/8.-Shop-service)
