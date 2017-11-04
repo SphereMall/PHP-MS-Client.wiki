@@ -31,3 +31,4 @@ $client = new Client([
 ```
 * [Multiple Resources](https://github.com/SphereMall/PHP-MS-Client/wiki/Multiple-Resources)
 * [Single Resource by ID](https://github.com/SphereMall/PHP-MS-Client/wiki/Single-Resource-by-ID)
+* [Limiting and Offsetting Results](https://github.com/SphereMall/PHP-MS-Client/wiki/Limiting-and-Offsetting-Results)
